@@ -1,0 +1,24 @@
+{
+  "DT40-PRO-GLORY": {
+    "credits": 500,
+    "created": 1796213091.0826833,
+    "used_by": null
+  },
+  "DT40-WELCOME": {
+    "credits": 50,
+    "created": 1796213091.0826874,
+    "used_by": null
+  },
+  "DT40-D890F9F3": {
+    "credits": 9999999,
+    "created": 1796214233.043779,
+    "used_by": "__admin__",
+    "used_at": 1796216323.5737283
+  },
+  "DT40-C33F412E": {
+    "credits": 9999999,
+    "created": 1796214235.12086,
+    "used_by": "__admin__",
+    "used_at": 1796214250.3174477
+  }
+}
